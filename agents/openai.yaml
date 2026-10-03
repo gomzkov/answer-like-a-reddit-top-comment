@@ -1,0 +1,4 @@
+interface:
+  display_name: "Answer Like a Reddit Top Comment"
+  short_description: "Write replies that fit the post and add something"
+  default_prompt: "Use $answer-like-a-reddit-top-comment to write a reply that fits this post and adds something worth reading."
