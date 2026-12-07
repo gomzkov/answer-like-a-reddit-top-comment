@@ -1,52 +1,72 @@
-# answer-like-a-reddit-top-comment
+<div align="center">
+  <img src="assets/logo.svg" alt="" width="96" height="96">
 
-An agent skill for clear, useful replies with the timing, humor and warmth found in good Reddit comments. It helps an agent choose what to contribute: an answer, a sharp observation, a joke or some reassurance.
+  <h1>answer-like-a-reddit-top-comment</h1>
 
-## What it’s for
+  <p>An agent skill for clear, useful replies with context, humor and warmth,<br>based on a study of 9,986 top Reddit posts.</p>
 
-- Reply to posts on Reddit and other platforms.
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+    <a href="https://github.com/gomzkov/answer-like-a-reddit-top-comment/stargazers"><img src="https://img.shields.io/github/stars/gomzkov/answer-like-a-reddit-top-comment" alt="GitHub stars"></a>
+    <a href="https://github.com/gomzkov/answer-like-a-reddit-top-comment/commits/main"><img src="https://img.shields.io/github/last-commit/gomzkov/answer-like-a-reddit-top-comment" alt="Last commit"></a>
+  </p>
+</div>
+
+## What it's for
+
+It's a general tone and structure, not a Reddit tool. The patterns come from top Reddit comments because votes show what readers actually liked. You can use it to:
+
+- Answer any question or prompt in this style.
+- Reply to a post or message on any platform.
 - Improve a draft while keeping your voice.
-- Ask agents for more natural everyday answers, with useful detail and occasional wit.
+- Explain why a comment worked.
+
+## How it works
+
+1. **Read** what you're answering: a question, a post, a story, a dilemma.
+2. **Pick one move**, like noticing a detail or adding the fact that changes things. All 10 are in [moves](references/moves.md).
+3. **Write** the main point first, keep it short, stop when it lands.
+
+No invented stories or facts, and no jokes at someone's pain.
 
 ## How it was made
 
-We collected 1,000 popular text posts from 20 Reddit communities, their three highest-scoring available text comments, and two lower-scoring comparisons per post. We measured patterns across all 5,000 comments and closely read 500 to study wording, tone, humor, relevance and useful detail.
-
-The aim was to turn those observations into practical writing guidance. This was a community-balanced sample, not Reddit’s global top 1,000. A small blinded comparison had mixed results; the skill doesn’t promise upvotes or better answers every time. [Method and findings](references/expanded-study.md).
+Built from the top 3 comments on 9,986 top Reddit posts (Dec 2023 to Feb 2026, 597 communities). Scripts measured all of them, 200 posts were read closely and 200 were held out for testing. It doesn't promise upvotes. Details: [study](references/study.md).
 
 ## Install
 
-### With the Skills CLI
-
-Requires Node.js and Git. Run:
+With the [Skills CLI](https://github.com/vercel-labs/skills) (needs Node.js and Git):
 
 ```sh
 npx skills add gomzkov/answer-like-a-reddit-top-comment --global
 ```
 
-Choose your agent when prompted. This uses the [Skills CLI](https://github.com/vercel-labs/skills).
+Choose your agent when prompted.
 
-### Ask your agent
-
-Copy and paste:
+Or paste this to your agent:
 
 ```text
 Install the answer-like-a-reddit-top-comment skill from
 https://github.com/gomzkov/answer-like-a-reddit-top-comment
-for this agent at user scope. Use your supported skill installer,
-or copy SKILL.md, references/ and agents/ into a skill folder named
-answer-like-a-reddit-top-comment in your user skills directory.
-Include all referenced files and confirm the skill is available.
+for this agent at user scope. Copy SKILL.md, references/ and agents/
+into a skill folder named answer-like-a-reddit-top-comment in your
+user skills directory, then confirm the skill is available.
 ```
 
-While the repository is private, either option requires GitHub access.
+To remove it:
+
+```sh
+npx skills remove answer-like-a-reddit-top-comment
+```
 
 ## Use
 
 ```text
-Use answer-like-a-reddit-top-comment to reply to this post: [URL or text]
+Use answer-like-a-reddit-top-comment: [your question, message or post]
 ```
 
-It drafts replies; it doesn’t post them. No Reddit account or API key is needed to use the skill. If a post isn’t accessible, paste its text or describe the media.
+For a post the agent can't open, paste its text or describe the image.
 
-MIT licensed. The collected Reddit posts and comments are not bundled.
+## License
+
+MIT

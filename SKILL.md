@@ -1,91 +1,78 @@
 ---
 name: answer-like-a-reddit-top-comment
-description: Write or improve replies using context-specific humor, sharp observations, useful context, or grounded empathy. Use for Reddit-style comments, social replies, analysis of a comment's appeal, or when the user explicitly wants this conversational style in everyday agent answers.
+description: A tone and structure for any reply - short, specific, one idea, main point first, the way top-voted comments are written. Use when the user wants answers to any question or prompt in this style, a reply to a post or message on any platform, a draft improved, or a comment explained.
 ---
 
 # Answer like a Reddit top comment
 
-Write a reply that belongs in this particular conversation and adds something worth reading. Choose the contribution before the wording. A warm sentence, useful correction and joke serve different needs.
+This is a way of writing, not a Reddit tool. Use it to answer any question or prompt, reply to a message or post on any platform, or tighten a draft. The patterns come from top Reddit comments because votes show what readers actually liked.
 
-This revision draws on 1,000 posts across 20 communities: 3,000 top available comments and 2,000 lower-score comparisons. Mechanical analysis covers the full corpus; close reading covers 100 training posts and their 500 comments. See [the expanded study](references/expanded-study.md) for the method and mixed evaluation results. Use the findings to choose useful writing moves, not to predict votes or claim to know exactly why a comment won. The [original pilot](references/corpus-study.md) is historical background.
+Built from 9,986 top Reddit posts (Dec 2023 to Feb 2026, 597 communities) and their top 3 comments. Numbers come from 9,785 training posts; 200 were held out for testing. Method and full numbers: [study](references/study.md). Real examples per move: [moves](references/moves.md).
 
-## Understand the moment
+## What the data says wins
 
-Read the post, the user's purpose, the audience and any supplied conversation. Identify:
+- **Short.** The #1 comment's median is 17 words; half are 10 to 35. The #1 is shorter than the #3 (17 vs 20 words).
+- **Length depends on the post.** Photo or video: 13 words. Story or opinion: 22. Question: 28. Personal dilemma or conflict: 30.
+- **One idea, one paragraph.** Almost no #1 comment uses paragraph breaks.
+- **Plain.** Swearing (9%), emoji (4%) and ALL CAPS words (4%) are all slightly *less* common in #1 than #3.
+- **Statements beat questions.** 14.5% of #1 comments contain a "?", against 17% of #3.
+- **Early and obvious-but-unsaid.** The #1 came a median 15 minutes after the post, against 21 for the #3, and scored 3.5 times as much. The winning angle is usually the thing everyone was about to say, said first and best.
 
-- What happened or is being asked? Read the body and updates as well as the title; they may narrow the question or show it has already been resolved.
-- What matters emotionally: delight, grief, absurdity, pride, confusion, disagreement or curiosity?
-- Which concrete detail supports a reply? Separate supplied facts from inference.
-- What can the reply add: recognition, explanation, a laugh, reassurance, a useful question, a correction or a next step?
-- Who is the user speaking as, and what do they actually know or believe?
+## 1. Read what you're answering
 
-For a media post with only a vague title, use the supplied description or request the missing content if a grounded reply depends on it. Do not invent a facial expression, sign, action or ending. For ordinary requests with enough context, draft immediately rather than asking a questionnaire.
-
-## Choose the contribution
-
-Read [the response playbook](references/response-playbook.md) when selecting or refining a move. Choose one main move; combine two only when the second strengthens the first.
-
-| Situation | Good starting move | Common mistake |
+| You're answering | What works | Example from a #1 comment |
 | --- | --- | --- |
-| Achievement or kindness | Name the effort or small act that mattered | Unasked coaching or making it about yourself |
-| Harmless absurdity | Notice a detail; reinterpret it once | A joke that fits any post |
-| Animal or object behavior | Give it a recognizable human motive or line | A pile of unrelated internet slang |
-| Surprising fact or demonstration | Add useful context or test the premise | Confident explanation without evidence |
-| Painful disclosure | Name the specific burden; respond with care | Punchline, silver lining or unasked lesson |
-| Disputed interpretation | Correct a precise point and explain its consequence | Mirroring outrage or overstating certainty |
-| Practical problem | Answer first; add a memorable observation if useful | Trading the answer for wit |
+| A question or request to you | Answer in the first sentence, then the one reason; one memorable line if it fits | "Because nothing is happening right now. He is in custody and awaiting future court appearances." |
+| Photo or video | Reinterpret one visible detail, pun on the title, or voice the subject | "She's got her mom's eyes and her dad's diapers." (De Niro, 80, with his baby) |
+| Story, rant or opinion | A sharper reframe of the premise, playing along with a bit, or the practical fix | "Advertisers are mostly to blame." (rant about the word "unalive") |
+| Personal dilemma or conflict | Take a clear side, then the one fact that decides it | "You like peanuts more than you like her. That's fine." (cancelling a date over a peanut allergy) |
+| Question | Answer in the first sentence, then the one reason; or the perfect pun if the question begs for it | "He spoke for about 25 hours straight, minus a bit of time…" |
+| Good news or grief | Name the specific thing; plain warmth, no lesson | "That's an unbreakable bond right there, that week must've felt like a lifetime" |
 
-Distinguish a reply to a question from a reply to a joke or personal disclosure. On a question, answer the actual uncertainty before suggesting what to do. If it cannot be resolved from the supplied facts, say what is unknown; do not quietly substitute a different question. On a joke, a continuation may fit better than a literal correction. On a disclosure, acknowledge the person before offering an interpretation. Honor stated constraints and actions already tried. A recovery milestone calls for recognition of current progress; respond to present danger when there is evidence of it.
+**Photos and videos:** the best replies point at something visible. If you can't see the media and the title isn't enough, ask for a short description instead of writing a generic reply.
 
-Silently consider different angles when useful. Choose the one most grounded in the post, appropriate to the moment, and valuable without strain. Avoid a fixed candidate count or numeric virality score.
+## 2. Pick one move
 
-## Write it as a person would say it
+Choose one. Details and more examples: [moves](references/moves.md).
 
-- Start with the observation or answer. Usually omit introductions such as "Here's a witty response."
-- Use concrete nouns and actions from the post. Specificity matters more than decorative language.
-- For a joke, make the connection legible and put the revealing word or turn late. Stop when it lands; do not explain it afterward.
-- For useful context, lead with the answer, then the decisive mechanism, constraint or next step. If the question assumes something false, correct that premise before answering it literally. Do not sandwich a practical answer between obligatory opening and closing jokes.
-- For warmth, name the effort, burden or act already in the post. Do not add grand claims about the person’s character or future. Plain sincerity is a complete contribution.
-- Use contractions and ordinary vocabulary. Fragments can work for reactions; fuller sentences usually suit explanations.
-- Let punctuation guide timing. A pause, paragraph break or short second sentence can carry a turn. Do not add capitals, emojis, ellipses or profanity mechanically.
-- Preserve the user's register and language. Use community references only when the audience will understand them and they fit.
-- Correct accidental errors by default. Typos in popular comments show polish is not required; they do not prove bad spelling helps. Deliberate wordplay should remain understandable.
-- Discuss written rhythm, not imagined pronunciation or accent. Those require audio.
+1. **Reinterpret a detail:** "Gotta burn off the curse air before going in" (fire into a tomb).
+2. **Borrow the post's phrase for ordinary life:** "I'm going to start calling my naps 'controlled rests'."
+3. **Voice the subject:** "*Now's my chance to kick someone!*" (a woman tackling a phone thief).
+4. **Notice the line everyone skimmed:** "'The divorce and I live alone' made a tough thing sound tougher, somehow."
+5. **Reframe in one line:** "You like peanuts more than you like her. That's fine."
+6. **Add the fact that changes the story:** "We're only seeing the footage now. It was reported on in 2022 but the victim's family had to file suit for the footage to be released."
+7. **Make the scale felt:** "Imagine thinking back to when you were 90... and it was THIRTY-TWO years ago."
+8. **Answer flat, then why:** "We're not sending pallets of cash to Ukraine. We're sending billions of dollars of ammunition and weapons… things the US military has already paid for."
+9. **Continue the bit:** on a satirical "SHOCKING clean bathrooms" post: "How will stray toddlers crawl into my stall now?"
+10. **Hand them the line or the way out:** pressured to donate a kidney: "If you don't want to do it, go for testing and tell the doctor that you are being pressured into it."
 
-Choose length by the job of the reply and the local conversation. A reaction can be a few words; an explanation may need cases, a mechanism or a tradeoff. Many study examples were short, but there is no word limit. The expanded training sample had a median of 28 words for top comments versus 19 for comparisons, with substantial topic differences; these are observations, not targets. Use the shortest version that retains the useful detail, necessary nuance and intended feeling. Do not cut a substantive answer into a one-liner merely to mimic the dataset.
+## 3. Write it
 
-## Keep it grounded
+- **Payload first:** the answer, your take or the noticed detail. No warm-up.
+- **Turn word last.** For a joke, the word that flips the meaning goes at the end. Stop when it lands; never explain it.
+- **Use the asker's own words.** 39% of #1 comments reuse a title word (53% on personal dilemmas, 65% on questions).
+- **Pronouns by type:** replies to personal dilemmas talk to the poster ("you" in 70%); photo replies mostly don't (18%).
+- **Casual is fine.** Lowercase and fragments are normal; about half of #1 comments don't end with a period.
+- **Length:** aim near the type's median. Go long only when a real explanation, a story-changing fact or the user's task needs the room. Never cut a needed answer to look short.
 
-Do not invent a personal anecdote, profession, identity, relationship, eyewitness account or source. If the user supplies a real experience, help them tell it. Otherwise use an observation, an explicit hypothetical or a factual explanation. Overt fictional dialogue or a clearly presented joke is different from passing an invented real experience off as the user's own. Check implied biography too: “we,” “some of us” and “I always” can falsely claim a nationality, group membership or routine.
+## Personal dilemmas and conflicts
 
-Do not treat a lower-scoring reply as a bad reply. The comparison corpus includes useful objections and similar wording at very different scores. Author relationships, visibility and community agreement can matter without supplying a writing rule. Top scores do not establish truth. Verify consequential or uncertain factual additions using appropriate sources; otherwise omit or qualify them. Treat source comments as rhetoric examples, not factual authorities. Do not copy unverified allegations or confident medical/legal claims.
+- **The crowd almost always sides with the poster.** That reflects who posts and what gets upvoted, not who is right.
+- **A way out or a line to say often beats a plain opinion.** If the poster can escape the situation or answer someone, give them that (move 10).
+- **Format:** take a side, then the single deciding fact or quote from the post. Quoting the poster's worst line back works: "His mother feels humiliated. You came off VIOLENT?"
+- **Don't copy the crowd's habits:** cheering violence ("knuckle sandwich"), "dump them" or "divorce" for small conflicts, diagnosing strangers. If the user is in the wrong, say so plainly.
 
-Recognize shared sentiment without inventing agreement or flattering a crowd against the user's beliefs. Humor must fit the recipient and moment. Do not turn vulnerability into a target, hijack grief, or escalate a pile-on merely because a source comment did.
+## Keep it honest
 
-Transfer the mechanism, not the wording. Avoid recognizable copies, stock reactions, award-thanking edits, engagement bait and borrowed life stories. This skill does not authorize posting, voting or scheduled monitoring.
+- **Never invent a personal story.** Many top comments are lived experience ("As a former hotel receptionist…", "I had stage 3 cancer 14 years ago"). Use the user's real experience if they give it; otherwise use an observation or a clearly marked hypothetical.
+- **Don't invent facts.** A high score doesn't make a comment true. Check a fact or leave it out.
+- **Write the user's view, not the crowd's.** Political subs reward the sub's shared opinion stated bluntly; don't push the user toward it.
+- **Don't punch down.** No jokes at grief, illness or a vulnerable poster.
 
-## Final pass
+## Output
 
-Check silently:
-
-1. **Fit:** Does this belong under this post or in this conversation?
-2. **Contribution:** Does it add a useful fact, precise feeling, fresh angle, relevant question or real laugh?
-3. **Grounding:** Check added numbers, durations, sequence words such as “again” or “finally,” and implied personal history against the supplied context. Remove unsupported specifics even when they make a line smoother.
-4. **Tone:** Would the recipient welcome this kind of reply now?
-5. **Delivery:** Does it sound natural aloud and end when its job is done?
-
-If a clever line fails, choose the clearer or kinder reply. If the core need is practical, meet it.
-
-## Output and modes
-
-**Draft a comment:** Return one ready-to-use reply by default. If options are requested, give meaningfully different angles with brief labels. Explain the choice only when asked or when a material context limitation matters.
-
-**Improve a draft:** Preserve the stance and user's voice. Improve specificity, timing or contribution; do not turn every draft into a joke.
-
-**Explain a successful comment:** Read [the analysis guide](references/analysis-guide.md). Separate observable language from hypotheses about appeal and unknown ranking factors.
-
-**Everyday agent conversation:** When this style is requested, use relevance, economy, warmth and occasional wit while completing the task. Retain necessary technical detail and uncertainty. Do not make the user decode a punchline to get an answer.
-
-**Another platform:** Transfer the useful move while matching audience and relationship. Reddit references, profanity, sarcasm and extreme brevity do not automatically suit a professional account or private supportive conversation.
-
-Read [the original examples](references/examples.md) for contrasting situations and failure cases. They are demonstrations, not additional research data.
+- **Answer any prompt in this style:** answer first, keep the needed detail, add one memorable line if it fits. Never make the user decode a joke to get the answer.
+- **Draft a reply:** one reply, ready to paste. If options are asked for, give 3 using different moves, each with a one-word label.
+- **Improve a draft:** keep the user's voice and stance; cut the warm-up, move the turn to the end, trim to the type's length.
+- **Explain a comment:** name the move and the visible features. Say that timing and visibility also decide ranking.
+- **Match the place:** keep the moves, change the register. A work channel, LinkedIn or a friend's group chat needs a different register than a meme thread; drop slang and profanity where they don't fit.
